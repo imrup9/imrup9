@@ -1,94 +1,143 @@
+<!-- SECTION 01 — HERO -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e1a,55:4c1d95,100:00f5ff&height=210&section=header&text=RUPAM%20MAITY&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20%E2%80%A2%20Neural%20Networks%20%E2%80%A2%20Data%20Analytics&descAlignY=58&descSize=18&descColor=00f5ff" alt="Rupam Maity header banner" />
+  <img src="./assets/hero-3d.svg" width="100%" alt="Rupam Maity — AI & Machine Learning Engineer | Software Developer" />
 </div>
 
+<br />
+
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=620&lines=%3E+IT+Student+%7C+AI+%26+ML+Explorer+from+Kolkata;%3E+Building+Ensemble+Models+%26+Neural+Networks;%3E+Turning+Datasets+into+Insights+on+Kaggle;%3E+Open+to+Collaborate%2C+Learn+%26+Build" alt="Typing SVG" />
+  <a href="https://github.com/imrup9">
+    <img src="https://img.shields.io/badge/GitHub-imrup9-172321?style=flat-square&logo=github&logoColor=F4F1EA&labelColor=315C4C" height="28" alt="GitHub" />
   </a>
-</div>
-
-<div align="center">
   <a href="https://www.linkedin.com/in/rupam-maity9">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-rupam--maity9-F4F1EA?style=flat-square&logo=linkedin&logoColor=F4F1EA&labelColor=315C4C" height="28" alt="LinkedIn" />
   </a>
   <a href="mailto:imrup9@gmail.com">
-    <img src="https://img.shields.io/badge/Email-A855F7?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-imrup9%40gmail.com-F4F1EA?style=flat-square&logo=gmail&logoColor=F4F1EA&labelColor=B58B56" height="28" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Kolkata%2C%20India-0f172a?style=for-the-badge&logo=googlemaps&logoColor=00F5FF" height="28" alt="Location: Kolkata, India" />
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=imrup9.imrup9&left_color=0f172a&right_color=00f5ff" height="28" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Location-Kolkata%2C%20India-E9E5DC?style=flat-square&logo=googlemaps&logoColor=315C4C&labelColor=172321" height="28" alt="Location: Kolkata, India" />
 </div>
 
 ---
 
-## `> /whoami`
+<!-- SECTION 02 — ABOUT ME -->
+### `02` · About Me
 
-```yaml
-name: Rupam Maity
-handle: "@imrup9"
-location: "Kolkata, India"
-focus:
-  - Machine Learning & Ensemble Methods
-  - Neural Networks & CNN Image Classification
-  - Data Analytics & Exploratory Data Analysis
-currently_learning:
-  - Artificial Intelligence & Deep Learning
-  - Scikit-learn & Seaborn
-platforms:
-  - GitHub
-  - Kaggle
-```
+I'm **Rupam Maity**, an IT student and developer based in **Kolkata, India**, focused on building intelligent, data-driven software. I enjoy taking ideas from raw datasets and exploratory analysis all the way through model evaluation, tuning, and deployable applications.
+
+| Domain | Focus |
+| :--- | :--- |
+| **Artificial Intelligence** | Applied AI workflows, intelligent assistants, and model-driven tooling |
+| **Machine Learning** | Supervised & unsupervised learning, ensemble methods, and leak-free pipelines |
+| **Deep Learning** | Convolutional Neural Networks (CNNs), hyperparameter tuning, and augmentation |
+| **Data Science** | EDA, dimensionality reduction (PCA, t-SNE, UMAP), and statistical interpretation |
+| **Full-Stack Development** | Clean backend APIs and interactive web interfaces for ML systems |
 
 ---
 
-## `> /stack`
+<!-- SECTION 03 — TECHNICAL SKILLS -->
+### `03` · Technical Skills
+
+**Programming**
+<p>
+  <img src="https://img.shields.io/badge/Python-E9E5DC?style=for-the-badge&logo=python&logoColor=315C4C" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-E9E5DC?style=for-the-badge&logo=openjdk&logoColor=315C4C" alt="Java" />
+  <img src="https://img.shields.io/badge/C-E9E5DC?style=for-the-badge&logo=c&logoColor=315C4C" alt="C" />
+  <img src="https://img.shields.io/badge/C++-E9E5DC?style=for-the-badge&logo=cplusplus&logoColor=315C4C" alt="C++" />
+</p>
+
+**Web Development**
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E9E5DC?style=for-the-badge&logo=html5&logoColor=315C4C" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-E9E5DC?style=for-the-badge&logo=css&logoColor=315C4C" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-E9E5DC?style=for-the-badge&logo=javascript&logoColor=315C4C" alt="JavaScript" />
+</p>
+
+**Machine Learning & Data**
+<p>
+  <img src="https://img.shields.io/badge/Scikit--learn-172321?style=for-the-badge&logo=scikitlearn&logoColor=F4F1EA" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/NumPy-172321?style=for-the-badge&logo=numpy&logoColor=F4F1EA" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-172321?style=for-the-badge&logo=pandas&logoColor=F4F1EA" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Matplotlib-172321?style=for-the-badge&logo=python&logoColor=B58B56" alt="Matplotlib" />
+</p>
+
+---
+
+<!-- SECTION 04 — GITHUB ANALYTICS -->
+### `04` · GitHub Analytics
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-0a0e1a?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/C++-0a0e1a?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
-  <img src="https://img.shields.io/badge/NumPy-0a0e1a?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-0a0e1a?style=for-the-badge&logo=pandas&logoColor=E2E8F0" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Scikit--learn-0a0e1a?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/Jupyter-0a0e1a?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Kaggle-0a0e1a?style=for-the-badge&logo=kaggle&logoColor=20BEFF" alt="Kaggle" />
-  <img src="https://img.shields.io/badge/MySQL-0a0e1a?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Oracle-0a0e1a?style=for-the-badge&logo=oracle&logoColor=F80000" alt="Oracle" />
-  <img src="https://img.shields.io/badge/Git-0a0e1a?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-0a0e1a?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+  <img src="https://raw.githubusercontent.com/imrup9/imrup9/stats-output/stats.svg" height="170" alt="GitHub statistics" />
+  <img src="https://raw.githubusercontent.com/imrup9/imrup9/languages-output/languages.svg" height="170" alt="Most-used programming languages" />
 </div>
 
----
-
-## `> /featured_projects`
-
-| Project | Focus | Tech |
-| :--- | :--- | :--- |
-| [Clustering Academic Project](https://github.com/imrup9/Clustering-Academic-Project) | Unsupervised ML clustering on breakfast cereal nutrition data (K-Means, Ward, DBSCAN, PCA) | Jupyter · Python |
-| [Employee Attrition — Ensemble](https://github.com/imrup9/Employee-Attrition-Prediction-Using-Ensemble-Techniques) | Gradient Boosting, Random Forest, AdaBoost & XGBoost comparison | Jupyter · Python |
-| [Employee Attrition — Voting](https://github.com/imrup9/Employee-Attrition-Prediction-using-Voting-Classifier) | Hard & Soft Voting Classifier with leak-free pipelines, EDA & interpretation | Jupyter · Scikit-learn |
-| [House Price Prediction](https://github.com/imrup9/house-price-prediction-voting-regressor) | Ensemble Voting Regressor combining Random Forest, Gradient Boosting & XGBoost | Jupyter · Python |
-
----
-
-## `> /telemetry`
+<br />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/imrup9/imrup9/stats-output/stats.svg" height="165" alt="GitHub stats card" />
-  <img src="https://raw.githubusercontent.com/imrup9/imrup9/languages-output/languages.svg" height="165" alt="Top languages card" />
+  <img src="https://streak-stats.demolab.com?user=imrup9&background=F4F1EA&border=D5D1C7&stroke=D5D1C7&ring=B58B56&fire=315C4C&currStreakLabel=172321&sideLabels=66736C&currStreakNum=172321&sideNums=172321&dates=66736C&border_radius=12" height="165" alt="GitHub contribution streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=imrup9&bg_color=F4F1EA&color=172321&line=315C4C&point=B58B56&area=true&area_color=315C4C&hide_border=false&border_color=D5D1C7" width="100%" alt="Contribution activity graph" />
 </div>
 
 ---
 
-## `> /activity_log`
+<!-- SECTION 05 — 3D CONTRIBUTION GRAPH -->
+### `05` · 3D Contribution Graph
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/imrup9/imrup9/3d-contrib-output/profile-architectural-3d.svg" width="100%" alt="Isometric 3D GitHub contribution graph" />
+</div>
+
+---
+
+<!-- SECTION 06 — FEATURED PROJECTS -->
+### `06` · Featured Projects
+
+| Project | Overview | Languages / Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Dimensionality Reduction** | Linear (PCA) and non-linear (t-SNE / UMAP) manifold decomposition uncovering latent student aptitude archetypes with an interactive dashboard. | Jupyter Notebook · Python | [Repository](https://github.com/imrup9/Dimensionality-Reduction) · [Live Demo](https://dimensionality-reduction-jbrr9.streamlit.app/) |
+| **CNN-Based Image Classification** | End-to-end CIFAR-10 deep learning pipeline featuring hyperparameter tuning with KerasTuner and data augmentation. | Jupyter Notebook · Python · TensorFlow | [Repository](https://github.com/imrup9/CNN-Based-Image-classification) |
+| **Customer Churn Analysis** | Leak-free binary classification pipeline analyzing telecom churn with Logistic Regression odds ratios, threshold tuning, and tree-based benchmarks. | Jupyter Notebook · Python | [Repository](https://github.com/imrup9/customer-churn-analysis-logistic-regression) |
+| **House Price Prediction** | Supervised ensemble Voting Regressor combining Random Forest, Gradient Boosting, and XGBoost for residential property valuation. | Jupyter Notebook · Python | [Repository](https://github.com/imrup9/house-price-prediction-voting-regressor) |
+| **Used Car Price Prediction** | Advanced Stacking Regressor ensemble predicting used-car selling prices from `cardekho_imputated.csv` (15,411 rows) using Random Forest, Gradient Boosting, and XGBoost. | Jupyter Notebook · Python | [Repository](https://github.com/imrup9/Used-Car-Price-Prediction-using-Stacking-regressor) |
+| **Pulse AI Assistant** | Full-stack AI assistant built with Python FastAPI and the official `google-genai` SDK featuring SSE streaming, multimodal image input, and voice dictation. | JavaScript · Python · FastAPI | [Repository](https://github.com/imrup9/pulse-ai) |
+
+---
+
+<!-- SECTION 07 — CONTRIBUTION ANIMATION -->
+### `07` · Contribution Animation
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imrup9/imrup9/pacman-output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/imrup9/imrup9/pacman-output/pacman-contribution-graph.svg" />
-    <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/imrup9/imrup9/pacman-output/pacman-contribution-graph.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imrup9/imrup9/snake-output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/imrup9/imrup9/snake-output/snake.svg" />
+    <img width="100%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/imrup9/imrup9/snake-output/snake.svg" />
   </picture>
 </div>
 
+---
+
+<!-- SECTION 08 — CONNECT WITH ME -->
+### `08` · Connect With Me
+
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5ff,45:4c1d95,100:0a0e1a&height=110&section=footer" alt="Footer banner" />
+  <a href="https://github.com/imrup9">
+    <img src="https://img.shields.io/badge/GitHub-imrup9-172321?style=flat-square&logo=github&logoColor=F4F1EA&labelColor=315C4C" height="28" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/rupam-maity9">
+    <img src="https://img.shields.io/badge/LinkedIn-rupam--maity9-F4F1EA?style=flat-square&logo=linkedin&logoColor=F4F1EA&labelColor=315C4C" height="28" alt="LinkedIn" />
+  </a>
+  <a href="mailto:imrup9@gmail.com">
+    <img src="https://img.shields.io/badge/Email-imrup9%40gmail.com-F4F1EA?style=flat-square&logo=gmail&logoColor=F4F1EA&labelColor=B58B56" height="28" alt="Email" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/footer-3d.svg" width="100%" alt="Rupam Maity footer" />
 </div>

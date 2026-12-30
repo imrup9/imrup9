@@ -22,7 +22,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=false&count_private=false&disable_animations=false&locale=en&hide_border=false&bg_color=0a0e1a&title_color=00f5ff&text_color=e2e8f0&icon_color=a855f7&border_color=1e293b&ring_color=00f5ff&border_radius=12
+          options: username=${{ github.repository_owner }}&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=false&count_private=false&disable_animations=false&locale=en&hide_border=false&bg_color=F4F1EA&title_color=172321&text_color=66736C&icon_color=315C4C&border_color=D5D1C7&ring_color=B58B56&border_radius=12
           path: dist/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true

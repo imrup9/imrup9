@@ -1,0 +1,23 @@
+<svg width="1200" height="128" viewBox="0 0 1200 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rupam Maity architectural footer">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@600&amp;display=swap');
+      .f-title { font: 600 18px 'Space Grotesk', 'Segoe UI', system-ui, sans-serif; fill: #F4F1EA; letter-spacing: 0.04em; }
+      .f-sub { font: 400 11px 'JetBrains Mono', ui-monospace, monospace; fill: #B58B56; letter-spacing: 0.14em; }
+      .f-meta { font: 400 11px 'JetBrains Mono', ui-monospace, monospace; fill: #A6B0A9; letter-spacing: 0.08em; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="128" rx="12" fill="#172321" />
+  <!-- Subtle architectural diagonal grid lines -->
+  <g stroke="#315C4C" stroke-width="0.8" opacity="0.32">
+    <line x1="0" y1="128" x2="180" y2="0" />
+    <line x1="120" y1="128" x2="300" y2="0" />
+    <line x1="900" y1="128" x2="1080" y2="0" />
+    <line x1="1020" y1="128" x2="1200" y2="0" />
+  </g>
+  <!-- Top champagne gold hairline -->
+  <rect x="520" y="24" width="160" height="1.5" rx="0.75" fill="#B58B56" />
+  <text x="600" y="58" text-anchor="middle" class="f-title">RUPAM MAITY</text>
+  <text x="600" y="80" text-anchor="middle" class="f-sub">AI &amp; ML ENGINEER · SOFTWARE DEVELOPER</text>
+  <text x="600" y="103" text-anchor="middle" class="f-meta">KOLKATA, INDIA  ·  GITHUB.COM/IMRUP9</text>
+</svg>

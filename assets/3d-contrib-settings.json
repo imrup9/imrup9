@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-architectural-3d.svg",
+  "backgroundColor": "#172321",
+  "foregroundColor": "#F4F1EA",
+  "strongColor": "#B58B56",
+  "weakColor": "#66736C",
+  "radarColor": "#B58B56",
+  "growingAnimation": true,
+  "contribColors": [
+    "#23332F",
+    "#315C4C",
+    "#4B7D6A",
+    "#8FA398",
+    "#B58B56"
+  ]
+}
