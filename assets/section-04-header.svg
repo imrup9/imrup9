@@ -1,0 +1,19 @@
+<svg width="1200" height="72" viewBox="0 0 1200 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="04 GitHub Analytics">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;family=Space+Grotesk:wght@700&amp;display=swap');
+      .num { font: 500 11px 'JetBrains Mono', ui-monospace, monospace; fill: #B58B56; letter-spacing: 0.14em; }
+      .title { font: 700 20px 'Space Grotesk', 'Segoe UI', sans-serif; fill: #172321; letter-spacing: -0.015em; }
+      .tag { font: 500 10px 'JetBrains Mono', ui-monospace, monospace; fill: #66736C; letter-spacing: 0.12em; }
+    </style>
+  </defs>
+  <rect x="4" y="10" width="1192" height="56" rx="12" fill="#172321" opacity="0.1" />
+  <rect x="2" y="6" width="1196" height="56" rx="12" fill="#D5D1C7" />
+  <rect x="2" y="2" width="1196" height="56" rx="12" fill="#F4F1EA" stroke="#FFFFFF" stroke-width="1.1" />
+  <rect x="20" y="17" width="5" height="26" rx="2.5" fill="#315C4C" />
+  <rect x="28" y="17" width="3" height="26" rx="1.5" fill="#B58B56" />
+  <text x="44" y="34" class="num">04</text>
+  <text x="74" y="36" class="title">GitHub Analytics</text>
+  <line x1="255" y1="30" x2="1008" y2="30" stroke="#D5D1C7" stroke-width="1" />
+  <text x="1174" y="34" text-anchor="end" class="tag">LIVE TELEMETRY</text>
+</svg>

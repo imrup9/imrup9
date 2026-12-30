@@ -1,23 +1,47 @@
-<svg width="1200" height="128" viewBox="0 0 1200 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rupam Maity architectural footer">
+<svg width="1200" height="162" viewBox="0 0 1200 162" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="08 Connect With Me — Rupam Maity architectural 3D footer">
   <defs>
     <style>
-      @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@600&amp;display=swap');
-      .f-title { font: 600 18px 'Space Grotesk', 'Segoe UI', system-ui, sans-serif; fill: #F4F1EA; letter-spacing: 0.04em; }
-      .f-sub { font: 400 11px 'JetBrains Mono', ui-monospace, monospace; fill: #B58B56; letter-spacing: 0.14em; }
-      .f-meta { font: 400 11px 'JetBrains Mono', ui-monospace, monospace; fill: #A6B0A9; letter-spacing: 0.08em; }
+      @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@600;700&amp;display=swap');
+      .f-eyebrow { font: 500 10.5px 'JetBrains Mono', ui-monospace, monospace; fill: #B58B56; letter-spacing: 0.16em; }
+      .f-title { font: 700 26px 'Space Grotesk', 'Segoe UI', system-ui, sans-serif; fill: #F4F1EA; letter-spacing: 0.02em; }
+      .f-sub { font: 400 11.5px 'JetBrains Mono', ui-monospace, monospace; fill: #C7CFC9; letter-spacing: 0.1em; }
+      .f-meta { font: 400 10px 'JetBrains Mono', ui-monospace, monospace; fill: #8FA398; letter-spacing: 0.12em; }
     </style>
+    <linearGradient id="fTop" x1="0" y1="0" x2="1200" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E2E2B" />
+      <stop offset="60%" stop-color="#172321" />
+      <stop offset="100%" stop-color="#121C1A" />
+    </linearGradient>
+    <linearGradient id="fGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFBC88" />
+      <stop offset="100%" stop-color="#B58B56" />
+    </linearGradient>
   </defs>
-  <rect x="0" y="0" width="1200" height="128" rx="12" fill="#172321" />
-  <!-- Subtle architectural diagonal grid lines -->
-  <g stroke="#315C4C" stroke-width="0.8" opacity="0.32">
-    <line x1="0" y1="128" x2="180" y2="0" />
-    <line x1="120" y1="128" x2="300" y2="0" />
-    <line x1="900" y1="128" x2="1080" y2="0" />
-    <line x1="1020" y1="128" x2="1200" y2="0" />
+
+  <!-- Extruded 3D dark slab -->
+  <rect x="6" y="14" width="1188" height="142" rx="16" fill="#0B1211" opacity="0.5" />
+  <rect x="2" y="8" width="1196" height="144" rx="14" fill="#0E1615" />
+  <rect x="2" y="2" width="1196" height="142" rx="14" fill="url(#fTop)" stroke="#315C4C" stroke-width="1.2" />
+
+  <!-- Subtle architectural isometric cubes on left & right -->
+  <g transform="translate(115, 76)" opacity="0.8">
+    <polygon points="-28,4 0,20 0,44 -28,28" fill="#0E1615" />
+    <polygon points="0,20 28,4 28,28 0,44" fill="#23332F" />
+    <polygon points="0,-12 28,4 0,20 -28,4" fill="#315C4C" stroke="#B58B56" stroke-width="0.9" />
+    <polygon points="0,-4 12,3 0,10 -12,3" fill="url(#fGold)" />
   </g>
-  <!-- Top champagne gold hairline -->
-  <rect x="520" y="24" width="160" height="1.5" rx="0.75" fill="#B58B56" />
-  <text x="600" y="58" text-anchor="middle" class="f-title">RUPAM MAITY</text>
-  <text x="600" y="80" text-anchor="middle" class="f-sub">AI &amp; ML ENGINEER · SOFTWARE DEVELOPER</text>
-  <text x="600" y="103" text-anchor="middle" class="f-meta">KOLKATA, INDIA  ·  GITHUB.COM/IMRUP9</text>
+
+  <g transform="translate(1085, 76)" opacity="0.8">
+    <polygon points="-28,4 0,20 0,44 -28,28" fill="#0E1615" />
+    <polygon points="0,20 28,4 28,28 0,44" fill="#23332F" />
+    <polygon points="0,-12 28,4 0,20 -28,4" fill="#315C4C" stroke="#B58B56" stroke-width="0.9" />
+    <polygon points="0,-4 12,3 0,10 -12,3" fill="url(#fGold)" />
+  </g>
+
+  <!-- Center identity block -->
+  <rect x="556" y="24" width="88" height="2.5" rx="1.25" fill="url(#fGold)" />
+  <text x="600" y="48" text-anchor="middle" class="f-eyebrow">08 / CONNECT</text>
+  <text x="600" y="80" text-anchor="middle" class="f-title">RUPAM MAITY</text>
+  <text x="600" y="102" text-anchor="middle" class="f-sub">AI &amp; Machine Learning Engineer  ·  Software Developer</text>
+  <text x="600" y="126" text-anchor="middle" class="f-meta">KOLKATA, INDIA  ·  GITHUB.COM/IMRUP9  ·  IMRUP9@GMAIL.COM</text>
 </svg>

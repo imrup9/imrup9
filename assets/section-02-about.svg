@@ -1,0 +1,96 @@
+<svg width="1200" height="310" viewBox="0 0 1200 310" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="02 About Me — Rupam Maity">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@600;700&amp;display=swap');
+      .meta { font: 500 10.5px 'JetBrains Mono', ui-monospace, monospace; fill: #315C4C; letter-spacing: 0.14em; }
+      .meta-muted { font: 400 10px 'JetBrains Mono', ui-monospace, monospace; fill: #66736C; letter-spacing: 0.1em; }
+      .title { font: 700 28px 'Space Grotesk', 'Segoe UI', system-ui, sans-serif; fill: #172321; letter-spacing: -0.02em; }
+      .body { font: 400 14.5px 'Inter', 'Segoe UI', system-ui, sans-serif; fill: #66736C; }
+      .body-strong { font: 500 14.5px 'Inter', 'Segoe UI', system-ui, sans-serif; fill: #172321; }
+      .tile-title { font: 600 12px 'Space Grotesk', 'Segoe UI', system-ui, sans-serif; fill: #172321; }
+      .tile-sub { font: 400 10.5px 'Inter', 'Segoe UI', system-ui, sans-serif; fill: #66736C; }
+      .tile-num { font: 500 10px 'JetBrains Mono', ui-monospace, monospace; fill: #B58B56; }
+    </style>
+    <linearGradient id="slabTop" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCFBF7" />
+      <stop offset="70%" stop-color="#F4F1EA" />
+      <stop offset="100%" stop-color="#EAE6DC" />
+    </linearGradient>
+    <filter id="tileShadow" x="-8%" y="-12%" width="116%" height="145%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#172321" flood-opacity="0.1" />
+    </filter>
+  </defs>
+
+  <!-- Outer 3D Extruded Slab -->
+  <rect x="6" y="12" width="1188" height="292" rx="16" fill="#172321" opacity="0.14" />
+  <rect x="2" y="6" width="1196" height="294" rx="14" fill="#D5D1C7" />
+  <rect x="2" y="2" width="1196" height="290" rx="14" fill="url(#slabTop)" stroke="#FFFFFF" stroke-width="1.2" />
+
+  <!-- Top Section Bar -->
+  <rect x="44" y="28" width="6" height="16" rx="2" fill="#315C4C" />
+  <rect x="52" y="28" width="3" height="16" rx="1.5" fill="#B58B56" />
+  <text x="68" y="40" class="meta">02 / ABOUT ME</text>
+  <line x1="210" y1="36" x2="1156" y2="36" stroke="#D5D1C7" stroke-width="1" />
+
+  <!-- Left Bio Column -->
+  <text x="44" y="92" class="title">Engineering intelligence with clarity.</text>
+  <rect x="44" y="106" width="64" height="3" rx="1.5" fill="#B58B56" />
+
+  <text x="44" y="142" class="body">I'm <tspan class="body-strong">Rupam Maity</tspan>, an IT student and developer based in</text>
+  <text x="44" y="165" class="body"><tspan class="body-strong">Kolkata, India</tspan>, focused on building intelligent, data-driven</text>
+  <text x="44" y="188" class="body">software. I enjoy taking ideas from raw datasets and</text>
+  <text x="44" y="211" class="body">exploratory analysis through model tuning and deployment.</text>
+
+  <text x="44" y="256" class="meta-muted">BASE: KOLKATA, IN  ·  PROFILE: @IMRUP9</text>
+
+  <!-- Right 3D Elevated Domain Cards -->
+  <g transform="translate(566, 66)">
+    <!-- Row 1 -->
+    <g filter="url(#tileShadow)">
+      <rect x="0" y="3" width="286" height="58" rx="10" fill="#D5D1C7" />
+      <rect x="0" y="0" width="286" height="58" rx="10" fill="#FAF8F4" stroke="#FFFFFF" stroke-width="1" />
+      <rect x="0" y="0" width="5" height="58" rx="2.5" fill="#315C4C" />
+      <text x="18" y="22" class="tile-num">01</text>
+      <text x="40" y="22" class="tile-title">Artificial Intelligence</text>
+      <text x="18" y="42" class="tile-sub">Applied AI workflows &amp; model tooling</text>
+    </g>
+
+    <g transform="translate(304, 0)" filter="url(#tileShadow)">
+      <rect x="0" y="3" width="286" height="58" rx="10" fill="#D5D1C7" />
+      <rect x="0" y="0" width="286" height="58" rx="10" fill="#FAF8F4" stroke="#FFFFFF" stroke-width="1" />
+      <rect x="0" y="0" width="5" height="58" rx="2.5" fill="#B58B56" />
+      <text x="18" y="22" class="tile-num">02</text>
+      <text x="40" y="22" class="tile-title">Machine Learning</text>
+      <text x="18" y="42" class="tile-sub">Ensembles &amp; leak-free ML pipelines</text>
+    </g>
+
+    <!-- Row 2 -->
+    <g transform="translate(0, 72)" filter="url(#tileShadow)">
+      <rect x="0" y="3" width="286" height="58" rx="10" fill="#D5D1C7" />
+      <rect x="0" y="0" width="286" height="58" rx="10" fill="#FAF8F4" stroke="#FFFFFF" stroke-width="1" />
+      <rect x="0" y="0" width="5" height="58" rx="2.5" fill="#172321" />
+      <text x="18" y="22" class="tile-num">03</text>
+      <text x="40" y="22" class="tile-title">Deep Learning</text>
+      <text x="18" y="42" class="tile-sub">CNNs, tuning &amp; data augmentation</text>
+    </g>
+
+    <g transform="translate(304, 72)" filter="url(#tileShadow)">
+      <rect x="0" y="3" width="286" height="58" rx="10" fill="#D5D1C7" />
+      <rect x="0" y="0" width="286" height="58" rx="10" fill="#FAF8F4" stroke="#FFFFFF" stroke-width="1" />
+      <rect x="0" y="0" width="5" height="58" rx="2.5" fill="#315C4C" />
+      <text x="18" y="22" class="tile-num">04</text>
+      <text x="40" y="22" class="tile-title">Data Science</text>
+      <text x="18" y="42" class="tile-sub">EDA, PCA, t-SNE &amp; UMAP analysis</text>
+    </g>
+
+    <!-- Row 3 Full Width Dark Feature Card -->
+    <g transform="translate(0, 144)" filter="url(#tileShadow)">
+      <rect x="0" y="4" width="590" height="54" rx="10" fill="#0E1615" opacity="0.55" />
+      <rect x="0" y="0" width="590" height="54" rx="10" fill="#172321" stroke="#315C4C" stroke-width="1" />
+      <rect x="0" y="0" width="5" height="54" rx="2.5" fill="#B58B56" />
+      <text x="18" y="31" class="tile-num">05</text>
+      <text x="42" y="31" font-family="Space Grotesk, Segoe UI, sans-serif" font-weight="600" font-size="13" fill="#F4F1EA">Full-Stack Development</text>
+      <text x="232" y="31" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" fill="#C7CFC9">Clean backend APIs &amp; interactive interfaces for ML systems</text>
+    </g>
+  </g>
+</svg>
