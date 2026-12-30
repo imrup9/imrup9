@@ -19,20 +19,13 @@ jobs:
 
     steps:
       - name: generate languages.svg
-        uses: readme-tools/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
           options: username=${{ github.repository_owner }}&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&hide_border=false&bg_color=0a0e1a&title_color=00f5ff&text_color=e2e8f0&border_color=1e293b&border_radius=12
           path: dist/languages.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: verify languages.svg
-        run: |
-          if grep -q "Something went wrong" dist/languages.svg; then
-            echo "::error::Generated languages.svg contains an error message:"
-            cat dist/languages.svg
-            exit 1
-          fi
+          fail_on_error: true
 
 
       - name: push languages.svg to the output branch
