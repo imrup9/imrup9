@@ -1,11 +1,15 @@
 <!-- SECTION 01 — HERO -->
 <div align="center">
   <a href="https://imrup9.github.io" title="Launch Interactive 3D Portfolio">
-    <img src="./assets/hero-3d.svg" width="100%" alt="Rupam Maity — AI & Machine Learning Engineer | Software Developer" />
+    <img src="./assets/hero-sculpture-3d.jpg" width="100%" alt="Rupam Maity — Sculpted 3D Torus-Knot Ribbon" />
   </a>
 </div>
 
-<br />
+<div align="center">
+  <h1>Rupam Maity</h1>
+  <p><strong>AI &amp; Machine Learning Engineer &nbsp;·&nbsp; Software Developer</strong><br />
+  Building intelligent solutions through machine learning, data science, and thoughtful software engineering.</p>
+</div>
 
 <div align="center">
   <a href="https://imrup9.github.io">
