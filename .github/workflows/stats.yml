@@ -1,14 +1,14 @@
 name: Generate stats card
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+  schedule: # execute every 12 hours on the hour
+    - cron: "0 */12 * * *"
 
   workflow_dispatch:
 
   push:
     branches:
-    - main
+      - main
 
 jobs:
   generate:
@@ -22,9 +22,17 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false
+          options: username=${{ github.repository_owner }}&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=false&count_private=false&disable_animations=false&locale=en&hide_border=false&bg_color=0a0e1a&title_color=00f5ff&text_color=e2e8f0&icon_color=a855f7&border_color=1e293b&ring_color=00f5ff&border_radius=12
           path: dist/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: verify stats.svg
+        run: |
+          if grep -q "Something went wrong" dist/stats.svg; then
+            echo "::error::Generated stats.svg contains an error message:"
+            cat dist/stats.svg
+            exit 1
+          fi
 
 
       - name: push stats.svg to the output branch
