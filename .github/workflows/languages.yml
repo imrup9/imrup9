@@ -22,7 +22,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&hide_border=false&bg_color=F4F1EA&title_color=172321&text_color=66736C&border_color=D5D1C7&border_radius=12
+          options: username=${{ github.repository_owner }}&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&hide_border=false&bg_color=101816&title_color=C9A16B&text_color=9EB0A8&border_color=263D36&border_radius=12
           path: dist/languages.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
