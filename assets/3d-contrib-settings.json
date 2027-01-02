@@ -1,17 +1,17 @@
 {
   "type": "normal",
   "fileName": "profile-architectural-3d.svg",
-  "backgroundColor": "#0E1116",
-  "foregroundColor": "#EDEAE4",
-  "strongColor": "#5BC0BE",
-  "weakColor": "#8F99A8",
-  "radarColor": "#8E7CC3",
+  "backgroundColor": "#1A211E",
+  "foregroundColor": "#F4F1EA",
+  "strongColor": "#C6A77A",
+  "weakColor": "#A5B0A3",
+  "radarColor": "#C6A77A",
   "growingAnimation": true,
   "contribColors": [
-    "#1C222D",
-    "#2A4A4F",
-    "#3B7D80",
-    "#5BC0BE",
-    "#8E7CC3"
+    "#26312C",
+    "#2E5245",
+    "#4F7D6A",
+    "#7A8A6E",
+    "#C6A77A"
   ]
 }
