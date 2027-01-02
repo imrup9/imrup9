@@ -4,8 +4,9 @@
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#26312C" stroke-width="1"/>
     </pattern>
   </defs>
-  <rect width="640" height="360" rx="10" fill="#1A211E"/>
-  <rect width="640" height="360" rx="10" fill="url(#sd6)"/>
+  <rect width="640" height="360" fill="#1A211E"/>
+  <rect width="640" height="360" fill="url(#sd6)"/>
+  <rect x="1" y="1" width="638" height="358" stroke="#2E5245" stroke-width="2"/>
   <text x="28" y="34" fill="#C6A77A" font-family="monospace" font-size="11" letter-spacing="1.6">VOTING REGRESSOR · RF + GBR + XGB</text>
   <line x1="72" y1="274" x2="574" y2="274" stroke="#2E5245" stroke-width="1.4"/>
   <line x1="72" y1="74" x2="72" y2="274" stroke="#2E5245" stroke-width="1.4"/>
